@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="icon" type="image/x-icon" href="<meta name="description" content="MeuSite - Uma plataforma moderna e responsiva com galeria de imagens, depoimentos de clientes e formulário de contato. Descubra nossos serviços e entre em contato conosco.">
+  <meta name="keywords" content="website, galeria, depoimentos, contato, serviços, página única">
+  <meta name="author" content="MeuSite">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="Portuguese">
+  <meta name="revisit-after" content="7 days">
+  <link rel="shortcut icon" href="img/icons8-site-50.png" type="image/x-icon">
+
+  <link rel="canonical" href="https://meusite.com">
+  ">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  
+  
+  <link rel="stylesheet" href="style.css">
+  
+  <title>MeuSite - Galeria, Depoimentos e Contato</title>
+</head>
+<body>
+  
+  <header class="main-header" role="banner">
+    <div class="container">
+      <a href="#hero" class="logo" aria-label="MeuSite - Ir para início">MeuSite</a>
+      <nav class="main-nav" role="navigation" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#gallery">Galeria</a></li>
+          <li><a href="#testimonials">Depoimentos</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-icon" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="main-nav">&#9776;</button>
+    </div>
+  </header>
+
+  
+  <main role="main">
+   
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h1>Bem-vindo ao MeuSite</h1>
+        <p>Descubra uma experiência digital única com nossa galeria de imagens e depoimentos de clientes satisfeitos.</p>
+        <a href="#gallery" class="cta-button">Explorar Galeria</a>
+      </div>
+    </section>
+
+    
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <h2>Nossa Galeria</h2>
+        <p class="section-subtitle">Confira nossa coleção de imagens de alta qualidade</p>
+        <div class="gallery-grid">
+          <article class="gallery-item">
+            <img src="img/gallery-1.jpg" alt="Paisagem montanhosa com lago e reflexo do céu">
+            <h3>Paisagem Natural</h3>
+            <p>Beleza natural em sua forma mais pura</p>
+          </article>
+          <article class="gallery-item">
+            <img src="img/gallery-2.jpg" alt="Pôr do sol colorido sobre o horizonte com nuvens">
+            <h3>Pôr do Sol</h3>
+            <p>Momentos mágicos ao entardecer</p>
+          </article>
+          <article class="gallery-item">
+            <img src="img/gallery-3.jpg" alt="Montanhas nevadas com vale verde ao fundo">
+            <h3>Montanhas</h3>
+            <p>Majestade das alturas</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <h2>Depoimentos de Clientes</h2>
+        <p class="section-subtitle">Veja o que nossos clientes dizem sobre nós</p>
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-content">
+              <p class="testimonial-text">"Excelente serviço! A qualidade das imagens e a apresentação do site superaram minhas expectativas."</p>
+              <footer class="testimonial-author">
+                <strong>João Silva</strong>
+                <span class="testimonial-role">Cliente Satisfeito</span>
+              </footer>
+            </div>
+            <div class="stars">★★★★★</div>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-content">
+              <p class="testimonial-text">"Muito profissional! Recomendo para qualquer pessoa que busca qualidade e dedicação."</p>
+              <footer class="testimonial-author">
+                <strong>Maria Santos</strong>
+                <span class="testimonial-role">Cliente Satisfeita</span>
+              </footer>
+            </div>
+            <div class="stars">★★★★★</div>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-content">
+              <p class="testimonial-text">"O atendimento foi impecável e o resultado final ficou perfeito. Voltaria a contratar!"</p>
+              <footer class="testimonial-author">
+                <strong>Pedro Oliveira</strong>
+                <span class="testimonial-role">Cliente Satisfeito</span>
+              </footer>
+            </div>
+            <div class="stars">★★★★★</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Entre em Contato</h2>
+        <p class="section-subtitle">Gostaria de saber mais? Envie-nos uma mensagem!</p>
+        <form class="contact-form" method="POST" action="#" novalidate>
+          <div class="form-group">
+            <label for="name">Nome Completo *</label>
+            <input type="text" id="name" name="name" required aria-required="true" placeholder="Seu nome">
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required aria-required="true" placeholder="seu@email.com">
+          </div>
+          <div class="form-group">
+            <label for="phone">Telefone</label>
+            <input type="tel" id="phone" name="phone" placeholder="(11) 99999-9999">
+          </div>
+          <div class="form-group">
+            <label for="subject">Assunto *</label>
+            <input type="text" id="subject" name="subject" required aria-required="true" placeholder="Assunto da mensagem">
+          </div>
+          <div class="form-group">
+            <label for="message">Mensagem *</label>
+            <textarea id="message" name="message" rows="6" required aria-required="true" placeholder="Sua mensagem aqui..."></textarea>
+          </div>
+          <button type="submit" class="submit-button">Enviar Mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="main-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; 2025 Allan. Todos os direitos reservados.</p>
+      <p class="footer-links">
+        <a href="#" aria-label="Política de Privacidade">Privacidade</a> | 
+        <a href="#" aria-label="Termos de Serviço">Termos</a> | 
+        <a href="#contact" aria-label="Ir para seção de contato">Contato</a>
+      </p>
+    </div>
+  </footer>
+
+ 
+  <script src="script.js" defer></script>
+</body>
+</html>
